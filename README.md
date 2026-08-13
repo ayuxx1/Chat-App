@@ -190,9 +190,8 @@ Through this project, I gained hands-on experience with:
 * Maven project management
 
 ## Author
+Ayush Pandey
 
-Harsh Mishra
+LinkedIn: https://www.linkedin.com/in/ayush-pandey-3522bb309b
 
-LinkedIn: https://linkedin.com/in/harsh-mishra2816
-
-GitHub: https://github.com/Harsh-Mishra28
+GitHub: https://github.com/ayuxx1
